@@ -31,4 +31,4 @@ Bump `app/pubspec.yaml` on `nightly` before promoting to `main`. The version gua
 - `rc` and `main` require every review conversation to be resolved. Reply with the fix or the reason no change is needed before resolving.
 - Branch protection applies to admins. Force pushes and deletion are blocked.
 
-Full details and Vercel/Supabase setup: [branch-environments.md](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/branch-environments.md)
+Full details and Vercel/Supabase setup: [[Branch Environments|Branch-Environments]]

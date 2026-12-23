@@ -6,4 +6,4 @@
 4. Resolve every review conversation before `rc` or `main`. Reply with what fixed it or why no change was needed.
 5. Bump `app/pubspec.yaml` before promoting to `main`.
 
-Agent and dependency rules: [docs/agents](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/agents)
+Agent and dependency rules: [docs/agents](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/agents) (stays in the repo)

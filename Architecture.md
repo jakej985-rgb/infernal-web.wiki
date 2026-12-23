@@ -6,11 +6,12 @@
 - **Backend:** Supabase (auth, sync, edge functions such as `report-crash`)
 - **Hosting:** Vercel, built by `build-vercel.sh`
 
-## App Bible
-The canonical design and domain reference lives in the repo: [App Bible](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/README.md)
+Detail: [[App Architecture|App-Architecture]], [[Vision]], [[Implementation Status|Implementation-Status]], [[UI Theme|UI-Theme]], [[Open Questions|Open-Questions]], [[App Bible|App-Bible]].
 
-- [Architecture](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/architecture/architecture.md)
-- [Vision](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/vision/vision.md)
-- [Implementation status](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/implementation/status.md)
-- Decisions: [offline-first](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/decisions/adr-001-offline-first.md), [Riverpod](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/decisions/adr-002-riverpod-state.md), [soft-delete sync](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/decisions/adr-003-soft-delete-sync.md), [local auth](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/decisions/adr-004-local-auth.md)
-- Features: [clients](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/clients.md), [appointments](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/appointments.md), [quotes](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/quotes.md), [inventory](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/inventory.md), [documents](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/documents.md), [reports](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/reports.md), [admin](https://github.com/jakej985-rgb/infernal-web/blob/nightly/docs/app_bible/features/admin.md)
+Decisions:
+- [[Decision Adr 001 Offline First|Decision-Adr-001-Offline-First]]
+- [[Decision Adr 002 Riverpod State|Decision-Adr-002-Riverpod-State]]
+- [[Decision Adr 003 Soft Delete Sync|Decision-Adr-003-Soft-Delete-Sync]]
+- [[Decision Adr 004 Local Auth|Decision-Adr-004-Local-Auth]]
+
+Per-file code docs for `app/lib` remain in the repo: https://github.com/jakej985-rgb/infernal-web/tree/nightly/docs/app_bible/lib
